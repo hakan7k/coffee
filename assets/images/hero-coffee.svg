@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 840" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="720" y2="840" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2B1E16"/>
+      <stop offset="55%" stop-color="#1D140F"/>
+      <stop offset="100%" stop-color="#120C08"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.72" cy="0.24" r="0.55">
+      <stop offset="0%" stop-color="#C68B59" stop-opacity="0.38"/>
+      <stop offset="60%" stop-color="#A85D34" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#18120E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="copperGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E3B184"/>
+      <stop offset="50%" stop-color="#C68B59"/>
+      <stop offset="100%" stop-color="#8A4B27"/>
+    </linearGradient>
+    <linearGradient id="coffeeLiquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5C2D16"/>
+      <stop offset="100%" stop-color="#1A0C06"/>
+    </linearGradient>
+    <linearGradient id="glassGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="720" height="840" fill="url(#bgGrad)"/>
+  <rect width="720" height="840" fill="url(#sunGlow)"/>
+
+  <!-- Subtle Botanical / Arch Backdrop -->
+  <path d="M90 740V320C90 170.883 210.883 50 360 50C509.117 50 630 170.883 630 320V740" stroke="#C68B59" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="360" cy="330" r="210" stroke="#C68B59" stroke-opacity="0.1" stroke-width="1" stroke-dasharray="6 8"/>
+
+  <!-- Walnut Countertop -->
+  <rect x="0" y="660" width="720" height="180" fill="#231710"/>
+  <line x1="0" y1="660" x2="720" y2="660" stroke="#C68B59" stroke-opacity="0.35" stroke-width="2"/>
+
+  <!-- V60 Glass Server -->
+  <path d="M250 490H470L515 628C521 646 508 660 489 660H231C212 660 199 646 205 628L250 490Z" fill="url(#glassGrad)" stroke="#FAF6F0" stroke-opacity="0.4" stroke-width="2"/>
+  <!-- Coffee Inside Server -->
+  <path d="M226 565H494L512 626C517 643 505 656 487 656H233C215 656 203 643 208 626L226 565Z" fill="url(#coffeeLiquid)"/>
+  <!-- Crema / Surface Highlight -->
+  <ellipse cx="360" cy="565" rx="134" ry="12" fill="#7A3E1E" fill-opacity="0.85"/>
+  <!-- Server Handle -->
+  <path d="M475 505C528 505 548 538 548 575C548 612 522 634 498 634" stroke="#FAF6F0" stroke-opacity="0.45" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Copper V60 Dripper -->
+  <path d="M210 340H510L412 486H308L210 340Z" fill="url(#copperGrad)"/>
+  <path d="M228 340L322 486M270 340L340 486M492 340L398 486M450 340L380 486" stroke="#4D2410" stroke-opacity="0.25" stroke-width="2"/>
+  <rect x="285" y="484" width="150" height="10" rx="5" fill="#C68B59"/>
+
+  <!-- Paper Filter Peak -->
+  <path d="M235 340L360 315L485 340Z" fill="#FAF6F0" fill-opacity="0.9"/>
+
+  <!-- Gooseneck Kettle Pouring -->
+  <g transform="translate(380, 120)">
+    <path d="M135 60H245L265 185C267 198 257 210 244 210H136C123 210 113 198 115 185L135 60Z" fill="#18120E" stroke="#C68B59" stroke-width="2"/>
+    <path d="M118 170C75 170 62 125 26 118C12 115 4 122 0 130" stroke="#18120E" stroke-width="14" stroke-linecap="round"/>
+    <path d="M118 170C75 170 62 125 26 118C12 115 4 122 0 130" stroke="#C68B59" stroke-width="2" stroke-linecap="round"/>
+    <path d="M250 85C288 85 302 115 302 145C302 175 282 192 260 192" stroke="#C68B59" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Water Stream -->
+  <path d="M380 250C372 285 368 310 362 332" stroke="#FAF6F0" stroke-opacity="0.7" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="360" cy="336" r="5" fill="#FAF6F0" fill-opacity="0.6"/>
+
+  <!-- Aromatic Steam -->
+  <path d="M325 305C315 275 340 255 328 220" stroke="#FAF6F0" stroke-opacity="0.22" stroke-width="3" stroke-linecap="round"/>
+  <path d="M395 295C410 265 385 245 400 210" stroke="#FAF6F0" stroke-opacity="0.18" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Scattered Roasted Coffee Beans on Counter -->
+  <g transform="translate(120, 668) rotate(-18)">
+    <ellipse cx="0" cy="0" rx="16" ry="11" fill="#3E2517" stroke="#6B422B" stroke-width="1.5"/>
+    <path d="M-12 0C-4 -4 4 4 12 0" stroke="#180D07" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(168, 682) rotate(24)">
+    <ellipse cx="0" cy="0" rx="15" ry="10" fill="#4A2C1B" stroke="#7A4B31" stroke-width="1.5"/>
+    <path d="M-11 0C-3 3 3 -3 11 0" stroke="#180D07" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(570, 676) rotate(-12)">
+    <ellipse cx="0" cy="0" rx="16" ry="11" fill="#3E2517" stroke="#6B422B" stroke-width="1.5"/>
+    <path d="M-12 0C-4 -4 4 4 12 0" stroke="#180D07" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

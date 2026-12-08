@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KAVVA ROASTERY — Nitelikli Kahve &amp; Taze Kavrum</title>
+  <meta name="description" content="Kavva Roastery ile tarladan fincana %100 izlenebilir, siparişe özel taze kavrulmuş single origin ve espresso kahveleri keşfedin.">
+  <meta name="theme-color" content="#18120E">
+  <meta property="og:title" content="KAVVA ROASTERY — Nitelikli Kahve &amp; Taze Kavrum">
+  <meta property="og:description" content="Siparişe özel mikro-lot kavrumlar, demleme asistanı ve aylık kahve aboneliği.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Kavva Roastery",
+    "description": "Nitelikli kahve kavurma atölyesi ve online kahve mağazası.",
+    "priceRange": "₺₺",
+    "currenciesAccepted": "TRY",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Moda Caddesi No: 42, Kadıköy",
+      "addressLocality": "İstanbul",
+      "addressCountry": "TR"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skip">İçeriğe Atla</a>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Duyuru">
+    <div class="container announcement-inner">
+      <span class="pulse-dot" aria-hidden="true"></span>
+      <p data-i18n="announcement">
+        750 ₺ ve üzeri siparişlerde <strong>Ücretsiz Kargo</strong> &bull; İlk siparişe özel <code>KAVVA10</code> koduyla %10 indirim
+      </p>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand-logo" aria-label="Kavva Roastery Ana Sayfa">
+        <svg class="brand-mark" width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="17" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M18 7C12.5 7 9 11.8 9 18C9 24.2 12.5 29 18 29C23.5 29 27 24.2 27 18C27 11.8 23.5 7 18 7Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M18.5 7.5C15.5 12 20.5 18 17.5 28.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">KAVVA</span>
+          <span class="brand-sub">ROASTERY</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Ana Menü">
+        <a href="#koleksiyon" class="nav-link" data-i18n="nav_collection">Koleksiyon</a>
+        <a href="#demleme-rehberi" class="nav-link" data-i18n="nav_brew">Demleme Asistanı</a>
+        <a href="#abonelik" class="nav-link" data-i18n="nav_sub">Abonelik</a>
+        <a href="#hikayemiz" class="nav-link" data-i18n="nav_story">Hikayemiz</a>
+        <a href="#iletisim" class="nav-link" data-i18n="nav_contact">İletişim</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Dili Değiştir">TR</button>
+
+        <button type="button" class="icon-btn" id="favorites-btn" aria-label="Favorilerim">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+          <span class="badge-count" id="favorites-count" hidden>0</span>
+        </button>
+
+        <button type="button" class="cart-trigger" id="cart-open-btn" aria-label="Sepeti Aç" aria-controls="cart-drawer" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="cart-label" data-i18n="cart">Sepet</span>
+          <span class="badge-count" id="cart-count">0</span>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menüyü Aç" aria-expanded="false" aria-controls="main-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-badge">
+            <span class="dot"></span>
+            <span data-i18n="hero_eyebrow">Haftalık Mikro-Lot Kavrum &bull; 86+ SCA Puanı</span>
+          </div>
+          <h1 class="hero-title" data-i18n="hero_title">
+            Sabah Ritüelinizi <em>Taze Kavrumla</em> Dönüştürün.
+          </h1>
+          <p class="hero-desc" data-i18n="hero_desc">
+            Etiyopya'nın yüksek rakımlı bahçelerinden Kolombiya'nın volkanik yamaçlarına; her çekirdeği siparişinizden sonraki 24 saat içinde küçük partiler halinde kavuruyor, demleme yönteminize özel öğütüyoruz.
+          </p>
+          <div class="hero-ctas">
+            <a href="#koleksiyon" class="btn btn-primary" data-i18n="hero_cta_primary">Çekirdekleri Keşfet</a>
+            <a href="#demleme-rehberi" class="btn btn-outline" data-i18n="hero_cta_secondary">Demleme Asistanı</a>
+          </div>
+          <dl class="hero-stats">
+            <div class="stat-item">
+              <dt data-i18n="stat_roast_label">Kavrum Süresi</dt>
+              <dd data-i18n="stat_roast_val">24 Saat</dd>
+            </div>
+            <div class="stat-item">
+              <dt data-i18n="stat_trace_label">İzlenebilirlik</dt>
+              <dd>%100</dd>
+            </div>
+            <div class="stat-item">
+              <dt data-i18n="stat_score_label">SCA Tadım Skoru</dt>
+              <dd>86.5+</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-image-frame">
+            <img src="assets/images/hero-coffee.svg" alt="Kavva Roastery espresso ve V60 pour-over kahve demleme barı" width="720" height="840" loading="eager">
+          </div>
+          <aside class="floating-roast-card" aria-label="Günün Kavrumu">
+            <div class="roast-card-header">
+              <span class="roast-tag" data-i18n="roast_live">Bugün Kavruldu</span>
+              <span class="mono-meta">LOT #26-ETH</span>
+            </div>
+            <p class="roast-card-title">Ethiopia Yirgacheffe Kochere</p>
+            <p class="roast-card-notes" data-i18n="roast_notes">Yasemin &bull; Bergamot &bull; Beyaz Şeftali</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Pillars -->
+    <section class="pillars-strip" aria-label="Hizmet Avantajları">
+      <div class="container pillars-grid">
+        <div class="pillar-item">
+          <span class="pillar-icon" aria-hidden="true">&#9749;</span>
+          <div>
+            <h2 class="pillar-title" data-i18n="pillar_1_t">Siparişe Özel Kavrum</h2>
+            <p class="pillar-text" data-i18n="pillar_1_d">Stokta beklemiş kahve yok; her hafta taze kavrum.</p>
+          </div>
+        </div>
+        <div class="pillar-item">
+          <span class="pillar-icon" aria-hidden="true">&#127793;</span>
+          <div>
+            <h2 class="pillar-title" data-i18n="pillar_2_t">Doğrudan Üreticiden</h2>
+            <p class="pillar-text" data-i18n="pillar_2_d">Çiftçiye adil ödeme ve %100 şeffaf tedarik zinciri.</p>
+          </div>
+        </div>
+        <div class="pillar-item">
+          <span class="pillar-icon" aria-hidden="true">&#128230;</span>
+          <div>
+            <h2 class="pillar-title" data-i18n="pillar_3_t">Valfli Aroma Paketi</h2>
+            <p class="pillar-text" data-i18n="pillar_3_d">Tek yönlü valf ile tazeliği koruyan geri dönüştürülebilir ambalaj.</p>
+          </div>
+        </div>
+        <div class="pillar-item">
+          <span class="pillar-icon" aria-hidden="true">&#9201;</span>
+          <div>
+            <h2 class="pillar-title" data-i18n="pillar_4_t">Aynı Gün Kargo</h2>
+            <p class="pillar-text" data-i18n="pillar_4_d">14:00'e kadar verilen siparişler aynı gün yola çıkar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Collection -->
+    <section class="section collection-section" id="koleksiyon">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker" data-i18n="col_kicker">SEÇKİ</span>
+            <h2 class="section-title" data-i18n="col_title">Kavrum Koleksiyonu</h2>
+          </div>
+          <p class="section-subtitle" data-i18n="col_sub">
+            Çekirdek veya demleme ekipmanınıza özel öğütme derecesi ve gramaj seçerek hemen sepetinize ekleyin.
+          </p>
+        </div>
+
+        <!-- Filters & Controls -->
+        <div class="catalog-controls">
+          <div class="category-tabs" role="tablist" aria-label="Ürün Kategorileri">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-category="all" data-i18n="cat_all">Tümü</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="single-origin" data-i18n="cat_single">Single Origin</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="espresso" data-i18n="cat_espresso">Espresso Blend</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="filter" data-i18n="cat_filter">Filtre &amp; Pratik</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="equipment" data-i18n="cat_equip">Ekipman</button>
+          </div>
+
+          <div class="catalog-tools">
+            <div class="roast-filters" role="group" aria-label="Kavrum Derecesi">
+              <button type="button" class="pill-btn active" data-roast="all" data-i18n="roast_all">Tüm Kavrumlar</button>
+              <button type="button" class="pill-btn" data-roast="light" data-i18n="roast_light">Açık</button>
+              <button type="button" class="pill-btn" data-roast="medium" data-i18n="roast_medium">Orta</button>
+              <button type="button" class="pill-btn" data-roast="dark" data-i18n="roast_dark">Koyu</button>
+            </div>
+
+            <div class="search-sort-group">
+              <label for="catalog-search" class="sr-only">Kahve Ara</label>
+              <input type="search" id="catalog-search" class="search-input" placeholder="Notaya veya kökene göre ara..." data-i18n-placeholder="search_ph">
+              <label for="catalog-sort" class="sr-only">Sırala</label>
+              <select id="catalog-sort" class="sort-select">
+                <option value="featured" data-i18n="sort_featured">Önerilen</option>
+                <option value="price-asc" data-i18n="sort_asc">Fiyat: Artan</option>
+                <option value="price-desc" data-i18n="sort_desc">Fiyat: Azalan</option>
+                <option value="rating" data-i18n="sort_rating">En Yüksek Puan</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="product-grid" aria-live="polite">
+          <!-- Rendered dynamically via js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Brew Assistant -->
+    <section class="section brew-section" id="demleme-rehberi">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker" data-i18n="brew_kicker">İNTERAKTİF REHBER</span>
+            <h2 class="section-title" data-i18n="brew_title">Akıllı Demleme Asistanı</h2>
+          </div>
+          <p class="section-subtitle" data-i18n="brew_sub">
+            Ekipmanınızı ve fincan sayınızı seçin; altın oran (Golden Ratio) reçetesini ve canlı demleme zamanlayıcısını anında başlatın.
+          </p>
+        </div>
+
+        <div class="brew-panel">
+          <div class="brew-config">
+            <h3 class="panel-heading" data-i18n="brew_method_q">1. Demleme Yöntemini Seçin</h3>
+            <div class="brew-methods" id="brew-methods" role="group" aria-label="Demleme Yöntemleri">
+              <button type="button" class="method-btn active" data-method="v60">V60 Pour Over</button>
+              <button type="button" class="method-btn" data-method="espresso">Espresso</button>
+              <button type="button" class="method-btn" data-method="french-press">French Press</button>
+              <button type="button" class="method-btn" data-method="chemex">Chemex</button>
+              <button type="button" class="method-btn" data-method="aeropress">AeroPress</button>
+              <button type="button" class="method-btn" data-method="moka">Moka Pot</button>
+            </div>
+
+            <div class="brew-sliders">
+              <div class="slider-header">
+                <label for="cup-slider" data-i18n="brew_cups">Fincan / Porsiyon Sayısı</label>
+                <span class="mono-badge" id="cup-display">2 Fincan</span>
+              </div>
+              <input type="range" id="cup-slider" min="1" max="6" value="2" step="1">
+
+              <div class="slider-header">
+                <label for="strength-select" data-i18n="brew_strength">Gövde &amp; Yoğunluk Tercihi</label>
+                <select id="strength-select" class="sort-select">
+                  <option value="light" data-i18n="str_light">Hafif &amp; Aromatik</option>
+                  <option value="balanced" selected data-i18n="str_bal">Dengeli (Altın Oran)</option>
+                  <option value="strong" data-i18n="str_strong">Yoğun &amp; Gövdeli</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="brew-tips-box">
+              <strong data-i18n="brew_tip_label">Barista Notu:</strong>
+              <p id="brew-tip-text">İlk 45 saniyede kahve gramajının 2 katı su ile çiçeklenme (blooming) yapın; gaz çıkışını bekleyin.</p>
+            </div>
+          </div>
+
+          <div class="brew-output">
+            <div class="recipe-metrics">
+              <div class="metric-card">
+                <span class="metric-label" data-i18n="m_coffee">Kahve</span>
+                <strong class="metric-value" id="calc-coffee">30 g</strong>
+              </div>
+              <div class="metric-card">
+                <span class="metric-label" data-i18n="m_water">Su Miktarı</span>
+                <strong class="metric-value" id="calc-water">500 ml</strong>
+              </div>
+              <div class="metric-card">
+                <span class="metric-label" data-i18n="m_temp">Su Sıcaklığı</span>
+                <strong class="metric-value" id="calc-temp">93 °C</strong>
+              </div>
+              <div class="metric-card">
+                <span class="metric-label" data-i18n="m_grind">Öğütme</span>
+                <strong class="metric-value metric-sm" id="calc-grind">Orta-İnce</strong>
+              </div>
+            </div>
+
+            <!-- Live Brew Timer -->
+            <div class="brew-timer-card">
+              <div class="timer-top">
+                <div>
+                  <span class="timer-label" data-i18n="timer_title">Canlı Demleme Zamanlayıcı</span>
+                  <div class="timer-clock" id="timer-display">00:00</div>
+                </div>
+                <div class="timer-target">
+                  <span data-i18n="timer_target">Hedef Süre:</span>
+                  <strong id="calc-time" class="mono-meta">02:45</strong>
+                </div>
+              </div>
+              <p class="timer-cue" id="timer-cue" data-i18n="timer_ready">Başlat'a basarak adım adım demleme rehberini takip edin.</p>
+              <div class="timer-actions">
+                <button type="button" class="btn btn-primary btn-sm" id="timer-start-btn" data-i18n="timer_start">Başlat</button>
+                <button type="button" class="btn btn-outline btn-sm" id="timer-reset-btn" data-i18n="timer_reset">Sıfırla</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subscription Builder -->
+    <section class="section subscription-section" id="abonelik">
+      <div class="container">
+        <div class="sub-wrapper">
+          <div class="sub-builder">
+            <span class="section-kicker" data-i18n="sub_kicker">%15 AVANTAJLI</span>
+            <h2 class="section-title" data-i18n="sub_title">Kişisel Kahve Aboneliği</h2>
+            <p class="section-subtitle" data-i18n="sub_sub">
+              Kahveniz hiç bitmesin. Damak tadınıza uygun taze kavrulmuş çekirdekleri seçtiğiniz sıklıkta kapınıza gönderelim. İstediğiniz zaman tek tıkla duraklatın.
+            </p>
+
+            <div class="sub-steps">
+              <div class="sub-group">
+                <span class="sub-label" data-i18n="sub_step1">1. Tat Profili</span>
+                <div class="pill-group" data-sub-group="profile">
+                  <button type="button" class="pill-btn active" data-val="Meyvemsi &amp; Çiçeksi" data-i18n="prof_fruity">Meyvemsi &amp; Çiçeksi</button>
+                  <button type="button" class="pill-btn" data-val="Çikolata &amp; Fındık" data-i18n="prof_choco">Çikolata &amp; Fındık</button>
+                  <button type="button" class="pill-btn" data-val="Barista Seçkisi (Sürpriz)" data-i18n="prof_surprise">Barista Seçkisi</button>
+                </div>
+              </div>
+
+              <div class="sub-group">
+                <span class="sub-label" data-i18n="sub_step2">2. Gönderim Sıklığı</span>
+                <div class="pill-group" data-sub-group="freq">
+                  <button type="button" class="pill-btn" data-val="Haftalık" data-i18n="freq_week">Haftalık</button>
+                  <button type="button" class="pill-btn active" data-val="2 Haftada Bir" data-i18n="freq_biweek">2 Haftada Bir</button>
+                  <button type="button" class="pill-btn" data-val="Aylık" data-i18n="freq_month">Aylık</button>
+                </div>
+              </div>
+
+              <div class="sub-group">
+                <span class="sub-label" data-i18n="sub_step3">3. Paket Miktarı</span>
+                <div class="pill-group" data-sub-group="size">
+                  <button type="button" class="pill-btn active" data-val="2 x 250g" data-price="640">2 &times; 250g</button>
+                  <button type="button" class="pill-btn" data-val="2 x 500g" data-price="1190">2 &times; 500g</button>
+                  <button type="button" class="pill-btn" data-val="2 x 1kg" data-price="2150">2 &times; 1kg</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sub-summary-card">
+            <div class="sub-badge" data-i18n="sub_save_badge">%15 Abone İndirimi Uygulandı</div>
+            <h3 data-i18n="sub_plan_title">Özel Abonelik Planınız</h3>
+            <ul class="sub-summary-list">
+              <li><span data-i18n="sub_sum_prof">Profil:</span> <strong id="sub-sum-profile">Meyvemsi &amp; Çiçeksi</strong></li>
+              <li><span data-i18n="sub_sum_freq">Sıklık:</span> <strong id="sub-sum-freq">2 Haftada Bir</strong></li>
+              <li><span data-i18n="sub_sum_size">Miktar:</span> <strong id="sub-sum-size">2 x 250g</strong></li>
+              <li><span data-i18n="sub_sum_ship">Kargo:</span> <strong class="text-sage" data-i18n="free_shipping">Ücretsiz</strong></li>
+            </ul>
+            <div class="sub-price-row">
+              <span class="old-price" id="sub-old-price">753 ₺</span>
+              <span class="new-price" id="sub-new-price">640 ₺</span>
+            </div>
+            <button type="button" class="btn btn-primary btn-full" id="add-sub-btn" data-i18n="sub_add_btn">Aboneliği Sepete Ekle</button>
+            <p class="sub-footnote" data-i18n="sub_footnote">Taahhüt yok. Hesabınızdan dilediğiniz zaman iptal edebilirsiniz.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Farm to Cup Story -->
+    <section class="section story-section" id="hikayemiz">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker" data-i18n="story_kicker">ŞEFFAF TEDARİK</span>
+            <h2 class="section-title" data-i18n="story_title">Tarladan Fincana İzlenebilirlik</h2>
+          </div>
+          <p class="section-subtitle" data-i18n="story_sub">
+            Her paketimizin arkasında hasat yılı, çiftlik rakımı, işleme yöntemi ve üreticiye ödenen doğrudan fiyat yer alır.
+          </p>
+        </div>
+
+        <div class="origins-grid">
+          <article class="origin-card">
+            <div class="origin-meta">
+              <span class="mono-meta">1.950 – 2.200m</span>
+              <span class="origin-process">Washed</span>
+            </div>
+            <h3>Etiyopya &bull; Yirgacheffe</h3>
+            <p data-i18n="orig_eth">Kochere bölgesindeki küçük aile çiftliklerinden gelen Heirloom varyetesi; çiçeksi yasemin ve canlı bergamot asiditesi sunar.</p>
+          </article>
+          <article class="origin-card">
+            <div class="origin-meta">
+              <span class="mono-meta">1.750 – 1.900m</span>
+              <span class="origin-process">Natural</span>
+            </div>
+            <h3>Kolombiya &bull; Huila</h3>
+            <p data-i18n="orig_col">Volkanik toprakta yetişen Caturra çekirdekleri güneşte kurutularak karamel, sütlü çikolata ve kırmızı meyve tatlılığı kazanır.</p>
+          </article>
+          <article class="origin-card">
+            <div class="origin-meta">
+              <span class="mono-meta">1.600 – 1.800m</span>
+              <span class="origin-process">Honey</span>
+            </div>
+            <h3>Guatemala &bull; Antigua</h3>
+            <p data-i18n="orig_gua">Pumice zengini topraklarda gölgede olgunlaşan Bourbon çekirdekleri; dengeli kakao, kavrulmuş badem ve uzun bitiş verir.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews & Newsletter -->
+    <section class="section social-proof-section" id="iletisim">
+      <div class="container">
+        <div class="reviews-grid">
+          <blockquote class="review-card">
+            <div class="stars" aria-label="5 üzerinden 5 yıldız">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Etiyopya Yirgacheffe paketini açtığım anda odaya yayılan yasemin kokusu inanılmazdı. V60 demleme asistanındaki reçete tam isabet."</p>
+            <footer>— Selin K., <cite>İstanbul</cite></footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="stars" aria-label="5 üzerinden 5 yıldız">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"İki haftalık abonelik kullanıyorum. Kavrum tarihinin hep 1-2 gün öncesine ait olması kremayı ve aromayı tamamen değiştiriyor."</p>
+            <footer>— Emre D., <cite>Ankara</cite></footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="stars" aria-label="5 üzerinden 5 yıldız">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Espresso Blend No.4 hem sütlü içeceklerde hem sade espresso olarak çok dengeli. Paketleme ve hızlı kargo için teşekkürler."</p>
+            <footer>— Zeynep A., <cite>İzmir</cite></footer>
+          </blockquote>
+        </div>
+
+        <div class="newsletter-box">
+          <div class="newsletter-copy">
+            <h2 data-i18n="nl_title">Yeni Hasat &amp; Tadım Bülteni</h2>
+            <p data-i18n="nl_sub">Mikro-lot hasatlar satışa çıktığında ilk siz haberdar olun. Spam yok, ayda sadece iki bülten.</p>
+          </div>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <div class="nl-input-row">
+              <label for="nl-email" class="sr-only">E-posta Adresiniz</label>
+              <input type="email" id="nl-email" required placeholder="ornek@eposta.com">
+              <button type="submit" class="btn btn-primary" data-i18n="nl_btn">Abone Ol</button>
+            </div>
+            <label class="checkbox-label">
+              <input type="checkbox" id="nl-kvkk" required>
+              <span data-i18n="nl_kvkk">KVKK Aydınlatma Metni kapsamında ticari elektronik ileti almayı kabul ediyorum.</span>
+            </label>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-text">
+          <span class="brand-name">KAVVA</span>
+          <span class="brand-sub">ROASTERY</span>
+        </div>
+        <p data-i18n="footer_desc">Kadıköy'deki kavurma atölyemizden Türkiye'nin dört bir yanına taze, izlenebilir ve etik nitelikli kahve.</p>
+        <p class="footer-address">Moda Caddesi No: 42, Kadıköy / İstanbul<br>merhaba@kavvaroastery.example &bull; +90 (216) 555 01 42</p>
+      </div>
+
+      <div class="footer-col">
+        <h3 data-i18n="footer_shop">Mağaza</h3>
+        <ul>
+          <li><a href="#koleksiyon" data-i18n="nav_collection">Koleksiyon</a></li>
+          <li><a href="#demleme-rehberi" data-i18n="nav_brew">Demleme Asistanı</a></li>
+          <li><a href="#abonelik" data-i18n="nav_sub">Abonelik</a></li>
+          <li><a href="#hikayemiz" data-i18n="nav_story">Hikayemiz</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 data-i18n="footer_legal">Yasal &amp; Politikalar</h3>
+        <ul>
+          <li><a href="privacy.html">Gizlilik Politikası (KVKK)</a></li>
+          <li><a href="terms.html">Kullanım Koşulları</a></li>
+          <li><button type="button" class="text-link legal-trigger" data-legal="distance">Mesafeli Satış Sözleşmesi</button></li>
+          <li><button type="button" class="text-link legal-trigger" data-legal="refund">İptal ve İade Koşulları</button></li>
+          <li><button type="button" class="text-link" id="open-cookie-prefs">Çerez Tercihleri</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 KAVVA ROASTERY. Tüm hakları saklıdır.</p>
+      <p class="payment-badges">256-Bit SSL &bull; VISA &bull; Mastercard &bull; TROY</p>
+    </div>
+  </footer>
+
+  <!-- Cart Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" hidden>
+    <div class="drawer-header">
+      <h2 id="cart-drawer-title" data-i18n="cart_title">Sepetiniz</h2>
+      <button type="button" class="close-btn" id="cart-close-btn" aria-label="Sepeti Kapat">&times;</button>
+    </div>
+
+    <div class="shipping-progress">
+      <p id="shipping-progress-text">Ücretsiz kargo için <strong>750 ₺</strong> kaldı.</p>
+      <div class="progress-track"><div class="progress-fill" id="shipping-progress-bar" style="width: 0%"></div></div>
+    </div>
+
+    <div class="drawer-body" id="cart-items-container">
+      <!-- Rendered dynamically -->
+    </div>
+
+    <div class="drawer-footer" id="cart-footer">
+      <form class="promo-form" id="promo-form">
+        <label for="promo-input" class="sr-only">İndirim Kodu</label>
+        <input type="text" id="promo-input" placeholder="İndirim kodu (örn: KAVVA10)">
+        <button type="submit" class="btn btn-outline btn-sm" data-i18n="apply">Uygula</button>
+      </form>
+      <div class="cart-totals">
+        <div class="total-row"><span data-i18n="subtotal">Ara Toplam</span><span id="cart-subtotal">0 ₺</span></div>
+        <div class="total-row discount-row" id="cart-discount-row" hidden><span>İndirim (KAVVA10)</span><span id="cart-discount">-0 ₺</span></div>
+        <div class="total-row"><span data-i18n="shipping">Kargo</span><span id="cart-shipping">0 ₺</span></div>
+        <div class="total-row grand-total"><span data-i18n="total">Toplam</span><span id="cart-total">0 ₺</span></div>
+      </div>
+      <button type="button" class="btn btn-primary btn-full" id="checkout-open-btn" data-i18n="checkout_btn">Siparişi Tamamla</button>
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="modal-backdrop" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-product-title" hidden>
+    <div class="modal-card modal-lg">
+      <button type="button" class="close-btn modal-close" aria-label="Kapat">&times;</button>
+      <div class="modal-product-grid" id="modal-product-body"></div>
+    </div>
+  </div>
+
+  <!-- Favorites Modal -->
+  <div class="modal-backdrop" id="favorites-modal" role="dialog" aria-modal="true" aria-labelledby="fav-modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="fav-modal-title" data-i18n="fav_title">Favorilerim</h2>
+        <button type="button" class="close-btn modal-close" aria-label="Kapat">&times;</button>
+      </div>
+      <div id="favorites-body" class="favorites-list"></div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal-backdrop" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="checkout-title" data-i18n="checkout_title">Güvenli Sipariş Formu</h2>
+        <button type="button" class="close-btn modal-close" aria-label="Kapat">&times;</button>
+      </div>
+      <form id="checkout-form" class="checkout-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="co-name">Ad Soyad *</label>
+            <input type="text" id="co-name" required placeholder="Adınız Soyadınız">
+          </div>
+          <div class="form-group">
+            <label for="co-phone">Telefon *</label>
+            <input type="tel" id="co-phone" required placeholder="05XX XXX XX XX">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="co-email">E-posta *</label>
+          <input type="email" id="co-email" required placeholder="ornek@eposta.com">
+        </div>
+        <div class="form-group">
+          <label for="co-address">Teslimat Adresi *</label>
+          <textarea id="co-address" rows="2" required placeholder="Mahalle, Sokak, No, İlçe / İl"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="co-payment">Ödeme Yöntemi</label>
+          <select id="co-payment">
+            <option value="card">Kredi / Banka Kartı (3D Secure)</option>
+            <option value="transfer">Havale / EFT</option>
+          </select>
+        </div>
+        <div class="checkout-legal">
+          <label class="checkbox-label">
+            <input type="checkbox" id="co-legal-agree" required>
+            <span><button type="button" class="text-link legal-trigger" data-legal="distance">Mesafeli Satış Sözleşmesi</button> ve <button type="button" class="text-link legal-trigger" data-legal="kvkk">KVKK Aydınlatma Metni</button>'ni okudum, onaylıyorum. *</span>
+          </label>
+        </div>
+        <div class="checkout-summary-bar">
+          <span>Ödenecek Tutar:</span>
+          <strong id="checkout-total-display">0 ₺</strong>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Siparişi Onayla</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Legal Modal -->
+  <div class="modal-backdrop" id="legal-modal" role="dialog" aria-modal="true" aria-labelledby="legal-modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="legal-modal-title">Yasal Bilgilendirme</h2>
+        <button type="button" class="close-btn modal-close" aria-label="Kapat">&times;</button>
+      </div>
+      <div id="legal-modal-body" class="legal-content"></div>
+    </div>
+  </div>
+
+  <!-- Cookie Consent Banner -->
+  <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Çerez Tercihleri" hidden>
+    <div class="cookie-text">
+      <strong>Çerez ve Gizlilik Tercihleri</strong>
+      <p>Size daha iyi bir alışveriş deneyimi sunmak için zorunlu ve analitik çerezler kullanıyoruz. Detaylar için KVKK metnimizi inceleyebilirsiniz.</p>
+    </div>
+    <div class="cookie-actions">
+      <button type="button" class="btn btn-outline btn-sm" id="cookie-essential-btn">Sadece Zorunlu</button>
+      <button type="button" class="btn btn-primary btn-sm" id="cookie-accept-btn">Tümünü Kabul Et</button>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

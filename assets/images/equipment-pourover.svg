@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" fill="none">
+  <rect width="600" height="480" fill="#F0E8DE"/>
+  <circle cx="300" cy="240" r="185" fill="#E3D7C8" fill-opacity="0.7"/>
+  <!-- Gooseneck Kettle -->
+  <path d="M165 180H295L315 365C316 378 306 388 293 388H167C154 388 144 378 145 365L165 180Z" fill="#18120E"/>
+  <rect x="172" y="164" width="116" height="16" rx="4" fill="#2B1E16"/>
+  <circle cx="230" cy="154" r="11" fill="#C68B59"/>
+  <path d="M148 338C105 338 112 240 82 225" stroke="#18120E" stroke-width="14" stroke-linecap="round"/>
+  <path d="M300 212C340 212 352 250 352 288C352 325 332 344 310 344" stroke="#18120E" stroke-width="12" stroke-linecap="round"/>
+  <!-- V60 Ceramic Dripper & Server -->
+  <path d="M385 260H495L515 366C518 378 509 388 496 388H384C371 388 362 378 365 366L385 260Z" fill="#FFFFFF" fill-opacity="0.55" stroke="#B7A492" stroke-width="2"/>
+  <path d="M372 325H508L514 366C516 376 508 384 496 384H384C372 384 364 376 366 366L372 325Z" fill="#4A2614" fill-opacity="0.88"/>
+  <path d="M362 175H518L465 256H415L362 175Z" fill="#FAF6F0" stroke="#D4C3B0" stroke-width="2"/>
+  <rect x="400" y="254" width="80" height="8" rx="4" fill="#C68B59"/>
+</svg>

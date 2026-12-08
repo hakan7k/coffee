@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" fill="none">
+  <rect width="600" height="480" fill="#EBE1D5"/>
+  <circle cx="300" cy="240" r="185" fill="#DFD1C0" fill-opacity="0.7"/>
+  <!-- Dark Roast Pouch -->
+  <path d="M195 95H395L412 375C413 392 400 405 383 405H207C190 405 177 392 178 375L195 95Z" fill="#241913" stroke="#3D2B20" stroke-width="2"/>
+  <path d="M191 95H399L390 62H200L191 95Z" fill="#1B120D" stroke="#3D2B20" stroke-width="2"/>
+  <rect x="218" y="152" width="154" height="186" rx="8" fill="#C68B59"/>
+  <circle cx="295" cy="215" r="24" fill="#18120E" fill-opacity="0.18" stroke="#18120E" stroke-width="1.5"/>
+  <path d="M295 198C288 207 302 223 295 232" stroke="#18120E" stroke-width="2" stroke-linecap="round"/>
+  <rect x="242" y="258" width="106" height="8" rx="4" fill="#18120E" fill-opacity="0.85"/>
+  <rect x="258" y="276" width="74" height="5" rx="2.5" fill="#18120E" fill-opacity="0.55"/>
+  <!-- Ceramic Espresso Cup -->
+  <g transform="translate(390, 315)">
+    <path d="M0 10H90L80 78C78 88 70 95 60 95H30C20 95 12 88 10 78L0 10Z" fill="#FAF6F0" stroke="#D4C3B0" stroke-width="2"/>
+    <path d="M88 24C108 24 114 40 110 54C106 68 90 70 82 68" stroke="#FAF6F0" stroke-width="8" stroke-linecap="round"/>
+    <ellipse cx="45" cy="12" rx="42" ry="9" fill="#C68B59"/>
+    <ellipse cx="45" cy="12" rx="34" ry="6" fill="#8C4E28"/>
+  </g>
+</svg>
